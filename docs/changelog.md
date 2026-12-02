@@ -1,1 +1,1 @@
-## ElectronJunkie Changelog (2026-11-15)
+## ElectronJunkie Changelog (2026-12-02)
